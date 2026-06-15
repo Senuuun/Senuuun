@@ -1,10 +1,9 @@
-# 👨🏻‍💻 Arthur Cechinel Nunes
-
+# Olá, eu sou Arthur Cechinel Nunes 👋
 **`Desenvolvedor Full Stack em formação`**
 
-Me chamo Arthur Cechinel Nunes, sou estudante de **Análise e Desenvolvimento de Sistemas** pelo **SESI SENAI**. Tenho interesse em desenvolvimento web, backend, APIs, banco de dados e criação de soluções práticas usando tecnologia.
+Estudante de **Análise e Desenvolvimento de Sistemas** pelo **SESI SENAI**, com interesse em desenvolvimento web, backend, APIs, banco de dados e criação de soluções práticas.
 
-Atualmente venho estudando e trabalhando com projetos envolvendo **JavaScript, Lua, Java, Python, React, Node.js, APIs REST, PostgreSQL e desenvolvimento para servidores RedM/RP**. Busco evoluir como desenvolvedor, melhorar minha base técnica e ganhar experiência em projetos reais.
+Atualmente estudo e desenvolvo projetos com **JavaScript, Lua, Java, Python, React, Node.js, PostgreSQL e RedM/RP**, buscando evoluir minha base técnica e ganhar experiência em projetos reais.
 
 <p align="left">
     <a href="https://www.linkedin.com/in/arthur-cechinel-nunes/" target="_blank">
@@ -183,18 +182,6 @@ Atualmente venho estudando e trabalhando com projetos envolvendo **JavaScript, L
     <img alt="Postman" src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white">
     <img alt="AWS" src="https://img.shields.io/badge/AWS_Cloud-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white">
 </p>
-
----
-
-## 📌 Áreas de interesse
-
-- Desenvolvimento Backend
-- Desenvolvimento Frontend
-- APIs REST
-- Banco de Dados
-- Sistemas Web
-- Cloud Computing
-- Desenvolvimento para RedM/RP
 
 ---
 
